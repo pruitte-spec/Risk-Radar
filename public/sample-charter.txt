@@ -1,0 +1,9 @@
+Sample Project Charter
+
+Project: Website Redesign
+Description: Redesign corporate website to improve conversion and accessibility.
+Key constraints:
+- Timeline: 3 months
+- Budget: $50,000
+
+Potential concerns: limited internal design resources, dependency on external CMS provider updates, compliance requirements for accessibility, stakeholder availability.
